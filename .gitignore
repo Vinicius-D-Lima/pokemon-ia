@@ -1,0 +1,43 @@
+cat > .gitignore << EOF
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+pokemon_ai_env/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dados e modelos treinados
+data/images/
+data/processed/
+models/trained/
+logs/
+*.pt
+*.onnx
+*.torchscript
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+config_secret.py
+api_keys.txt
+
+# Temporary files
+*.tmp
+*.temp
+screenshots/
+EOF
